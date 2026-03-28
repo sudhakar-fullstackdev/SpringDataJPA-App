@@ -16,7 +16,6 @@ public class UserInfoService {
 	public void saveUserInfo() {
         UserInfoEntity user = new UserInfoEntity();
 
-        user.setId(100) ;
         user.setName("Sudhakar");
         user.setAge(30);
         user.setCity("Singapore");
